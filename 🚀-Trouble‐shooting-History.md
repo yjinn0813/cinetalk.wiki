@@ -1,5 +1,3 @@
-# 🚀 Trouble-shooting History
-
 ## Week 1
 
 [1주차 작업기록 (2024.07.01 ~ 07.07)](https://hjinn0813.tistory.com/84)
